@@ -1,0 +1,17 @@
+# Fichiers que Git doit ignorer (ils ne partiront jamais sur GitHub)
+
+# Secrets éventuels
+.env
+.env.*
+
+# Fichiers système Windows et macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Réglages personnels de l'éditeur
+.vscode/
+
+# Brouillons et fichiers de travail
+*.tmp
+brouillon/
